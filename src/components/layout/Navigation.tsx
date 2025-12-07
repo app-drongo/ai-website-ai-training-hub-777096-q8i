@@ -10,8 +10,9 @@ const DEFAULT_NAVIGATION = {
   brandName: 'AI TrainHub',
   brandIcon: 'Brain',
   navItems: [
-    { label: 'Hero', href: '#hero' },
-    { label: 'Features', href: '#features' },
+    { label: 'Home', href: '/' },
+    { label: 'Features', href: '/#features' },
+    { label: 'Pricing', href: '/pricing' },
   ],
   ctaText: 'Get Started',
   ctaHref: '/signup',
